@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Domek w górach"
+        android:textSize="90px"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:paddingTop="20px"/>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="222dp"
+        android:src="@drawable/gory" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/teal">
+
+        <Button
+            android:id="@+id/polub"
+            android:layout_width="75dp"
+            android:layout_height="32dp"
+            android:backgroundTint="@color/teal"
+            android:onClick="polubienia"
+            android:paddingLeft="0px"
+            android:text="POLUB"
+            android:textSize="30px" />
+
+        <Button
+            android:id="@+id/usun"
+            android:layout_width="wrap_content"
+            android:layout_height="35dp"
+            android:textSize="30px"
+            android:paddingLeft="0px"
+            android:backgroundTint="@color/teal"
+            android:onClick="reset"
+            android:text="USUŃ" />
+
+        <Button
+            android:id="@+id/zapisz"
+            android:layout_width="wrap_content"
+            android:layout_height="37dp"
+            android:backgroundTint="@color/teal"
+            android:text="ZAPISZ"
+            android:textSize="30px"
+            android:paddingLeft="0px"
+            android:onClick="zapisanie"/>
+
+        <Button
+            android:id="@+id/umow"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:backgroundTint="@color/teal"
+            android:text="UMÓW"
+            android:onClick="umow"
+            android:paddingLeft="0px"
+            android:textSize="30px" />
+
+        <Button
+            android:id="@+id/onas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@color/teal"
+            android:textSize="30px"
+            android:onClick="ONasIntencja"
+            android:text="O NAS"
+            android:paddingLeft="0px"/>
+
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 polubień"
+        android:layout_gravity="end"
+        android:id="@+id/ilosc" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/gray"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Opis"
+        android:textStyle="bold"
+        android:textSize="40px"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Odwiedź komfortowy domek w Sudetach blisko do szlaków turystycznych" />
+
+</LinearLayout>

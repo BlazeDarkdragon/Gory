@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Umow"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FORMULARZ REJESTRACJI"
+        android:textSize="60px"/>
+    <EditText
+        android:layout_width="220dp"
+        android:layout_height="50dp"
+        android:hint="Treść wiadomości"
+        android:inputType="textCapSentences"/>
+
+    <EditText
+        android:layout_width="220dp"
+        android:layout_height="50dp"
+        android:hint="Imię i nazwisko"
+        android:inputType="textCapWords"/>
+    <EditText
+        android:layout_width="220dp"
+        android:layout_height="50dp"
+        android:hint="Ulica"
+        android:inputType="textCapWords"/>
+    <EditText
+        android:layout_width="220dp"
+        android:layout_height="50dp"
+        android:hint="Miasto"
+        android:inputType="textCapWords"/>
+    <EditText
+        android:layout_width="220dp"
+        android:layout_height="50dp"
+        android:hint="Email"
+        android:inputType="textEmailAddress"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/teal"
+        android:text="Zatwiedz"
+        android:onClick="akceptacja"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/teal"
+        android:text="Powrót"
+        android:onClick="powrot"/>
+
+</LinearLayout>
